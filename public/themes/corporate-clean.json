@@ -1,0 +1,93 @@
+{
+  "id": "corporate-clean",
+  "name": "Corporate Clean",
+  "colors": {
+    "bg": "#0B1220",
+    "panel": "#141E30",
+    "panelDark": "#09101C",
+    "primary": "#38BDF8",
+    "primaryDark": "#0284C7",
+    "accent": "#F59E0B",
+    "sky": "#1E3A5F",
+    "dirt": "#334155",
+    "stone": "#475569",
+    "warning": "#FBBF24",
+    "urgent": "#F87171",
+    "text": "#F8FAFC",
+    "textShadow": "#020617"
+  },
+  "fonts": {
+    "display": "Space Grotesk",
+    "body": "JetBrains Mono"
+  },
+  "clockStyle": "minimal",
+  "progressStyle": "bar",
+  "background": {
+    "type": "gradient",
+    "variants": ["day", "dusk", "night"],
+    "scenery": ["stars"]
+  },
+  "effects": {
+    "pixelated": false,
+    "textShadow": false,
+    "urgencyAnimation": "pulse",
+    "colonAnimation": "solid"
+  },
+  "brand": {
+    "eventLogo": "/assets/sustain-iq-logo.png",
+    "tagline": "Mine ideas, craft the future.",
+    "organizers": [
+      {
+        "name": "VVCE",
+        "logo": "/assets/vvce-logo.png",
+        "shape": "circle"
+      },
+      {
+        "name": "Dept. of CV",
+        "logo": "/assets/civil-dept-logo.png",
+        "shape": "circle"
+      },
+      {
+        "name": "Inunity",
+        "logo": "/assets/inunity-logo.png",
+        "shape": "circle"
+      },
+      {
+        "name": "IVC",
+        "logo": "/assets/ivc-logo.png",
+        "shape": "circle"
+      }
+    ]
+  },
+  "sounds": {
+    "hourChime": {
+      "enabled": true,
+      "notes": [
+        { "frequency": 587.33, "durationMs": 140, "delayMs": 0, "gain": 0.25, "waveform": "sine" },
+        { "frequency": 880, "durationMs": 220, "delayMs": 150, "gain": 0.28, "waveform": "sine" }
+      ]
+    },
+    "announcement": {
+      "enabled": true,
+      "notes": [
+        { "frequency": 659.25, "durationMs": 120, "delayMs": 0, "gain": 0.28, "waveform": "sine" },
+        { "frequency": 987.77, "durationMs": 200, "delayMs": 130, "gain": 0.3, "waveform": "sine" }
+      ]
+    },
+    "final10": {
+      "enabled": true,
+      "notes": [
+        { "frequency": 783.99, "durationMs": 140, "delayMs": 0, "gain": 0.35, "waveform": "triangle" },
+        { "frequency": 1046.5, "durationMs": 220, "delayMs": 160, "gain": 0.38, "waveform": "triangle" }
+      ]
+    },
+    "end": {
+      "enabled": true,
+      "notes": [
+        { "frequency": 523.25, "durationMs": 140, "delayMs": 0, "gain": 0.35, "waveform": "sine" },
+        { "frequency": 783.99, "durationMs": 140, "delayMs": 150, "gain": 0.35, "waveform": "sine" },
+        { "frequency": 1046.5, "durationMs": 320, "delayMs": 300, "gain": 0.4, "waveform": "sine" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+*.local
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

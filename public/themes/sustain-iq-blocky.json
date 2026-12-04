@@ -1,0 +1,77 @@
+{
+  "id": "sustain-iq-blocky",
+  "name": "Sustain-IQ Blocky",
+  "colors": {
+    "bg": "#101D02",
+    "panel": "#4B545E",
+    "panelDark": "#272D37",
+    "primary": "#ADF604",
+    "primaryDark": "#1D4802",
+    "accent": "#FADC46",
+    "sky": "#88B8E0",
+    "dirt": "#7A4214",
+    "stone": "#585860",
+    "warning": "#D97820",
+    "urgent": "#D62828",
+    "text": "#F6FFF0",
+    "textShadow": "#081D02"
+  },
+  "fonts": {
+    "display": "Press Start 2P",
+    "body": "VT323"
+  },
+  "clockStyle": "hotbar",
+  "progressStyle": "xp-bar",
+  "background": {
+    "type": "parallax-pixel",
+    "variants": ["day", "dusk", "night"],
+    "scenery": [
+      "floating-island",
+      "grass-hills",
+      "oak-trees",
+      "blocky-clouds",
+      "cave-ores",
+      "torches",
+      "square-sun-moon",
+      "stars"
+    ]
+  },
+  "effects": {
+    "pixelated": true,
+    "textShadow": "3px 3px 0",
+    "urgencyAnimation": "tnt-shake",
+    "colonAnimation": "blink"
+  },
+  "brand": {
+    "eventLogo": "/assets/sustain-iq-logo.png",
+    "tagline": "Mine ideas, craft the future.",
+    "organizers": [
+      {
+        "name": "VVCE",
+        "logo": "/assets/vvce-logo.png",
+        "shape": "round"
+      },
+      {
+        "name": "Dept. of CV",
+        "logo": "/assets/civil-dept-logo.png",
+        "shape": "round"
+      },
+      {
+        "name": "Inunity",
+        "logo": "/assets/inunity-logo.png",
+        "shape": "round"
+      },
+      {
+        "name": "IVC",
+        "logo": "/assets/ivc-logo.png",
+        "shape": "round"
+      }
+    ]
+  },
+  "sounds": {
+    "hourChime": "levelup.ogg",
+    "announcement": "click.ogg",
+    "final10": "hiss.ogg",
+    "end": "boom.ogg"
+  }
+}
